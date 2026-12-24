@@ -437,19 +437,19 @@ export function champsInvalides(mode: Mode, v: {
   const e: Record<string, string> = {};
   const vide = (n: number) => !Number.isFinite(n);
   const longueur = (id: string, n: number) => {
-    if (vide(n)) e[id] = "Champ vide";
+    if (vide(n)) e[id] = "Champ vide ou illisible";
     else if (n <= 0) e[id] = "Doit être supérieure à 0";
     else if (n > MAX_LONGUEUR) e[id] = `Trop grande (maximum ${fmt(MAX_LONGUEUR, 0)} mm)`;
   };
   const bord = (id: string, n: number) => {
-    if (vide(n)) e[id] = "Champ vide";
+    if (vide(n)) e[id] = "Champ vide ou illisible";
     else if (n < 0) e[id] = "Ne peut pas être négative";
   };
   if (mode === "intervals") {
     longueur("L", v.L);
     bord("ds", v.Ds);
     bord("de", v.De);
-    if (vide(v.maxIntervals)) e.pm = "Champ vide";
+    if (vide(v.maxIntervals)) e.pm = "Champ vide ou illisible";
     else if (v.maxIntervals < 1) e.pm = "Au moins 1 intervalle";
     else if (!Number.isInteger(v.maxIntervals)) e.pm = "Nombre entier attendu";
     if (!e.L && !e.ds && !e.de && v.Ds + v.De >= v.L) e.ds = `Les distances au bord (${fmt(v.Ds + v.De)} mm) dépassent la longueur`;

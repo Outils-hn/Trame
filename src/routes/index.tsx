@@ -131,7 +131,7 @@ function ChampTrame({
           {suffix}
         </span>
       </div>
-      {error && <p id={`${id}-erreur`} className="text-xs text-destructive">{error === "Champ vide" && texte.trim() !== "" ? "Saisissez un nombre, par exemple 3000" : error}</p>}
+      {error && <p id={`${id}-erreur`} className="text-xs text-destructive">{error === "Champ vide ou illisible" && texte.trim() !== "" ? "Saisissez un nombre, par exemple 3000" : error}</p>}
     </div>
   );
 }
