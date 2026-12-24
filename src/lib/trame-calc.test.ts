@@ -196,7 +196,7 @@ describe("quick wins : saisies a corriger", () => {
     expect(champsInvalides("intervals", { ...base, maxIntervals: 2.5 }).pm).toMatch(/entier/);
     expect(champsInvalides("pitch", { ...base, E: 0 }).E).toMatch(/supérieure à 0/);
     expect(champsInvalides("maxpitch", { ...base, Emax: -300 }).emax).toMatch(/supérieure à 0/);
-    expect(champsInvalides("intervals", { ...base, L: NaN }).L).toBe("Champ vide");
+    expect(champsInvalides("intervals", { ...base, L: NaN }).L).toBe("Champ vide ou illisible");
   });
   it("collage : une longueur vide n'est plus lue comme une piece de 2 mm", () => {
     const { pieces, ignored } = parsePieces("A1\t3000\nB2\t\nB3\t-50");
