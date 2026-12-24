@@ -50,7 +50,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
           Cette page ne s'est pas chargée
         </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Une erreur est survenue. Essayez de recharger la page ou de revenir à l'accueil.
+          Une erreur est survenue. Essaie de recharger la page ou de revenir à l'accueil.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button

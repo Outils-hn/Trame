@@ -77,10 +77,10 @@ export function ResultsView({
               {multi
                 ? `${options.length} pièce${options.length > 1 ? "s" : ""}`
                 : `${options.length} possibilité${options.length > 1 ? "s" : ""}`}{" "}
-              · cliquez une ligne pour le détail
+              · clique une ligne pour le détail
             </span>
             {multi && (
-              <CopyButton text={piecesTable(options)} done="Tableau copié, collez-le dans Excel" title="Copier le tableau pour Excel">
+              <CopyButton text={piecesTable(options)} done="Tableau copié, colle-le dans Excel" title="Copier le tableau pour Excel">
                 <ClipboardList className="size-3.5" /> Tableau
               </CopyButton>
             )}

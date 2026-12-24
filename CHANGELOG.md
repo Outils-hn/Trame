@@ -4,6 +4,10 @@ Le numéro de version se met à jour dans `src/lib/version.ts` (pied de page et 
 
 Chaque version qui change quelque chose de visible pour l'équipe a une puce « Nouveauté : … », en langage courant : c'est la seule phrase affichée sur la page « Nouveautés » de l'Accueil.
 
+## 3.41 — 24 décembre 2026
+
+- Nouveauté : l'appli te tutoie partout, comme les autres.
+
 ## 3.40 — 24 décembre 2026
 
 - Nouveauté : un champ rempli avec autre chose qu'un nombre est annoncé « vide ou illisible ».

@@ -84,7 +84,7 @@ try {
   await p3.locator("#L").fill("1000000000000"); await p3.waitForTimeout(300);
   verif("Longueur absurde refusee avec un message", /Trop grande/.test((await p3.locator("#L-erreur").textContent().catch(() => "")) ?? ""));
   await p3.locator("#L").fill("abc"); await p3.waitForTimeout(300);
-  verif("Texte illisible : message exact", /Saisissez un nombre/.test((await p3.locator("#L-erreur").textContent().catch(() => "")) ?? ""));
+  verif("Texte illisible : message exact", /Saisis un nombre/.test((await p3.locator("#L-erreur").textContent().catch(() => "")) ?? ""));
   await p3.getByRole("tab", { name: /entraxe fixe/i }).click(); await p3.waitForTimeout(300);
   await p3.locator("#L2").fill("3000"); await p3.locator("#E").fill("0,01"); await p3.waitForTimeout(300);
   verif("Entraxe 0,01 : refuse, pas de resultat faux", /Entraxe trop petit/.test((await p3.locator("#E-erreur").textContent().catch(() => "")) ?? ""));
