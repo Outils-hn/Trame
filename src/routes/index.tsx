@@ -131,7 +131,7 @@ function ChampTrame({
           {suffix}
         </span>
       </div>
-      {error && <p id={`${id}-erreur`} className="text-xs text-destructive">{error === "Champ vide ou illisible" && texte.trim() !== "" ? "Saisissez un nombre, par exemple 3000" : error}</p>}
+      {error && <p id={`${id}-erreur`} className="text-xs text-destructive">{error === "Champ vide ou illisible" && texte.trim() !== "" ? "Saisis un nombre, par exemple 3000" : error}</p>}
     </div>
   );
 }
@@ -516,7 +516,7 @@ function TrameApp() {
                           className="font-mono text-sm tabular-nums"
                         />
                         <p className="text-xs text-muted-foreground">
-                          Collez deux colonnes depuis Excel ou tapez « A1 3000 ».{" "}
+                          Colle deux colonnes depuis Excel ou tape « A1 3000 ».{" "}
                           {parsed3.pieces.length} pièce{parsed3.pieces.length > 1 ? "s" : ""} lue
                           {parsed3.pieces.length > 1 ? "s" : ""}
                           {parsed3.ignored > 0 &&
@@ -626,7 +626,7 @@ function TrameApp() {
               empty={
                 isMulti && !parsed3.pieces.length ? (
                   <div className="rounded-xl border border-dashed border-border bg-card p-10 text-center text-sm text-muted-foreground">
-                    Ajoutez des pièces (repère et longueur) pour voir leur répartition.
+                    Ajoute des pièces (repère et longueur) pour voir leur répartition.
                   </div>
                 ) : 
                 mode !== "pitch" && integers ? (
@@ -643,7 +643,7 @@ function TrameApp() {
                 ) : (
                   <div role="alert" className="rounded-xl border border-dashed border-destructive/40 bg-card p-10 text-center text-sm text-muted-foreground">
                     {premiereErreur
-                      ? <>Corrigez le champ en rouge : <b className="font-semibold text-destructive">{premiereErreur}</b>.</>
+                      ? <>Corrige le champ en rouge : <b className="font-semibold text-destructive">{premiereErreur}</b>.</>
                       : "Aucune répartition possible avec ces valeurs."}
                   </div>
                 )
@@ -667,7 +667,7 @@ function EmptyIntegerNotice({ message, onShowDecimals }: { message: string; onSh
       <HexWireframe className="h-20 w-20" />
       <p className="max-w-sm text-sm font-medium text-gray-600 dark:text-zinc-300">{message}</p>
       <p className="text-xs text-gray-400 dark:text-zinc-500">
-        Décochez l'option pour afficher les cotes avec décimales.
+        Décoche l'option pour afficher les cotes avec décimales.
       </p>
       <button
         type="button"

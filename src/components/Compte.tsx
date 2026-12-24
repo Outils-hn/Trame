@@ -39,7 +39,7 @@ export function ConnexionDialog() {
       <DialogContent className="max-w-sm">
         <DialogHeader>
           <DialogTitle>Connexion</DialogTitle>
-          <DialogDescription>Votre compte Index, valable partout.</DialogDescription>
+          <DialogDescription>Ton compte Index, valable partout.</DialogDescription>
         </DialogHeader>
         <form id="form-connexion" className="space-y-3" onSubmit={(e) => { e.preventDefault(); void valider(); }}>
           <div className="space-y-1.5">

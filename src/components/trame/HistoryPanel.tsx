@@ -77,7 +77,7 @@ export function HistoryPanel() {
           </div>
           {corb && (
             <ul className="mt-2 space-y-1 rounded border border-dashed border-border p-2">
-              <li className="text-xs text-muted-foreground">Corbeille : vos calculs retirés depuis moins de 30 jours.</li>
+              <li className="text-xs text-muted-foreground">Corbeille : tes calculs retirés depuis moins de 30 jours.</li>
               {corb.length === 0 && <li className="py-1 text-center text-xs text-muted-foreground">Corbeille vide.</li>}
               {corb.map((c) => (
                 <li key={c.id} className="flex items-center gap-2">
@@ -113,7 +113,7 @@ export function HistoryPanel() {
         <div className="mt-4 space-y-2 overflow-y-auto px-4 pb-4">
           {entries.length === 0 ? (
             <p className="rounded-lg border border-dashed border-border px-4 py-8 text-center text-xs text-muted-foreground">
-              Aucun calcul enregistré pour le moment. Copiez ou exportez une répartition pour
+              Aucun calcul enregistré pour le moment. Copie ou exporte une répartition pour
               l'ajouter ici.
             </p>
           ) : (
