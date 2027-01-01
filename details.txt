@@ -1,0 +1,27 @@
+NOTE detail [01-intervalles-defaut] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [01-intervalles-defaut] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [02-intervalles-longueur-decimale] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [02-intervalles-longueur-decimale] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [03-entraxe-fixe] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [03-entraxe-fixe] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [04-entraxe-maximum-une-piece] orphelin « automatiquement » dans span.text-pretty.text-xs : Calculer les distances au bord automatiquement
+NOTE detail [04-entraxe-maximum-une-piece] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [04-entraxe-maximum-une-piece] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [05-entraxe-maximum-plusieurs-pieces] orphelin « automatiquement » dans span.text-pretty.text-xs : Calculer les distances au bord automatiquement
+NOTE detail [05-entraxe-maximum-plusieurs-pieces] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [05-entraxe-maximum-plusieurs-pieces] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [06-historique] orphelin « automatiquement » dans span.text-pretty.text-xs : Calculer les distances au bord automatiquement
+NOTE detail [06-historique] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [06-historique] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [07-mode-sombre] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [07-mode-sombre] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [08-mobile] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [08-mobile] page plus large que l'ecran (437 > 390)
+NOTE detail [08-mobile] hors ecran button.cursor-help.rounded-full : mm ronds
+NOTE detail [09-mobile-entraxe-maximum] orphelin « automatiquement » dans span.text-pretty.text-xs : Calculer les distances au bord automatiquement
+NOTE detail [09-mobile-entraxe-maximum] libelle sur 2 lignes button.bandeau-btn : Se connecter
+NOTE detail [09-mobile-entraxe-maximum] page plus large que l'ecran (437 > 390)
+NOTE detail [09-mobile-entraxe-maximum] hors ecran button.cursor-help.rounded-full : conseillé
+NOTE detail [09-mobile-entraxe-maximum] hors ecran button.cursor-help.rounded-full : mm ronds
+NOTE detail [09-a-propos] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [09-a-propos] libelle sur 2 lignes button.bandeau-btn : Se connecter
